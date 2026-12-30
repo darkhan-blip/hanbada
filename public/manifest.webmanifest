@@ -1,0 +1,19 @@
+{
+  "name": "Hanbada — Корейский язык (TOPIK I–II)",
+  "short_name": "Hanbada",
+  "description": "Системное изучение корейского языка с нуля до TOPIK I–II (1–5 гып): 2 683 слова с SRS, грамматика, диктанты, письмо и интерактивное чтение.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0e11",
+  "theme_color": "#0d0e11",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
